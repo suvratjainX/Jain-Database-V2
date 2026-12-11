@@ -1,36 +1,9 @@
-# Hi, I'm Suvrat Jain
-
-I'm a student developer learning about web development, open-source projects, and creating useful tools for the community. I build modern websites with React, Next.js, and TypeScript, while continuously learning new technologies and improving my skills.
-
-Currently, I'm working on **Jain Database V2**, a modern digital collection of Jain Granths, Bhajans, and spiritual resources designed to make knowledge more accessible and organized for everyone.
-
-### What I'm Working On
-- Jain Database V2
-- Modern web applications with Next.js
-- Clean and responsive UI/UX design
-- Open-source and personal projects
-
-### Currently Learning
-- Advanced React & Next.js
-- TypeScript Best Practices
-- Web Performance Optimization
-- Full-Stack Development
-
-### Goals
-- Build impactful projects
-- Contribute to open source
-- Learn new technologies
-- Create tools that help people
-
-### Connect With Me
-- GitHub: https://github.com/SuvratJainX
-- Website: https://suvratjain.netlify.app
-
-> "Learning, building, and improving one project at a time."
-# Jain Database V2
+# Jain Database V2(ARCHIVED)
 
 A Database containing hundreds and hundreds of Bhajans, Poojas, Artis, Granthas in English and Hindi
 and Lots and Lots more.
+
+Currently Archived untill further notice.
 
 
 
@@ -125,10 +98,3 @@ You can contribute code, report issues, suggest improvements, or share the proje
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SuvratJainX)
 [![Website](https://img.shields.io/badge/Jain_Database_V2-7C3AED?style=for-the-badge&logo=&logoColor=white)](https://suvratjainx.github.io/)
 [![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suvratjain2025@gmail.com)
-## Github Stats
-
-![GitHub Mini Badge](https://ghstats.dev/api/mini?username=SuvratJainX&theme=midnight_sakura&label=Github+Stars)
-
-![GitHub Stats](https://ghstats.dev/api/card?username=SuvratJainX&theme=midnight_sakura)
-
-![Top Languages](https://ghstats.dev/api/langs?username=SuvratJainX&theme=midnight_sakura&layout=donut_vertical)
